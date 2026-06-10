@@ -1,0 +1,65 @@
+# Power BI Files
+*.pbit                          # Power BI Template files
+*.pbix.bak                      # Backup files
+*.pbix~                         # Temporary files
+
+# Temporary and Cache Files
+*.tmp
+*.temp
+*.cache
+*.log
+~$*
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python Cache (if using Python scripts)
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive Data
+credentials.json
+secrets.json
+config.secret.json
+
+# Temporary Exports
+export/
+temp/
+tmp/
+*.xlsx
+*.csv
+
+# Build Artifacts
+build/
+dist/
+*.egg-info/
+
+# Node (if using Node.js integration)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Large Files
+*.zip
+*.rar
+*.7z
